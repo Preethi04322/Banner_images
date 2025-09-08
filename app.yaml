@@ -1,0 +1,16 @@
+runtime: nodejs20
+service: kiosk-banner  # Name of the new service
+env: standard
+entrypoint: node server.js
+# env_variables:
+#   PORT: "8080"
+#   QUESTDB_HOST: "optimus-qdb-01.southeastasia.cloudapp.azure.com"
+#   QUESTDB_PORT: "8812"
+#   QUESTDB_USER: "admin"
+#   QUESTDB_PASSWORD: "mueWLfKKlQG7cwnIAbp"
+#   QUESTDB_DATABASE: "qdb"
+#   QUESTDB_REST_PASSWORD: "ProngAllergyWild41"
+handlers:
+  - url: /.*
+    script: auto
+
